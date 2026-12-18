@@ -1,5 +1,6 @@
 {
   "cssTheme": "Blue Topaz",
   "accentColor": "#71a4d0",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }
